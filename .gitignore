@@ -1,0 +1,4 @@
+# Binaries live as release assets, never in git history.
+*.dmg
+*.exe
+*.zip
